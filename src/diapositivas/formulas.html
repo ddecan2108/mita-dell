@@ -1,0 +1,30 @@
+<section class="slide page" id="formulas" data-title="Qué se mide: las fórmulas">
+  <h1>Qué se mide: las fórmulas</h1>
+  <div class="cols" style="margin-top:30px;gap:64px">
+    <div class="stack">
+      <div class="row" data-a="left" style="--d:150ms"><span class="ib m"><svg class="ic"><use href="#i-basket"/></svg></span><h2>Consumo del hogar, 2001</h2></div>
+      <div class="eq m" data-a="fade" style="--d:350ms" data-tex="c_i=\ln\!\left(\dfrac{\delta_i\,(C_i-T_i)}{A_i+0.5\,N^{5\text{–}14}_i+0.4\,N^{0\text{–}4}_i}\right)"></div>
+      <dl class="terms" data-a="rise" style="--d:600ms">
+        <dt>C<sub>i</sub> − T<sub>i</sub></dt><dd>consumo total menos transferencias recibidas: lo que el hogar genera por sí mismo</dd>
+        <dt>δ<sub>i</sub></dt><dd>deflactor de ENAHO a precios de Lima Metropolitana</dd>
+        <dt>A, N</dt><dd>adultos; niños de 5 a 14 años (pesan 0.5) y de 0 a 4 (pesan 0.4)</dd>
+        <dt>ln</dt><dd>logaritmo: el coeficiente se lee como cambio porcentual</dd>
+      </dl>
+      <p class="small">ENAHO 2001: 1,013 hogares en 52 distritos a menos de 50 km.</p>
+    </div>
+    <div class="stack" data-step="1">
+      <div class="row"><span class="ib m"><svg class="ic"><use href="#i-child"/></svg></span><h2>Talla baja infantil, 2005</h2></div>
+      <div class="eq m" data-tex="s_i=\mathbf{1}\!\left[\dfrac{h_i-\mathrm{Me}(\text{edad}_i)}{\mathrm{DE}(\text{edad}_i)}&lt;-2\right]"></div>
+      <dl class="terms">
+        <dt>h<sub>i</sub></dt><dd>talla del escolar de 6 a 9 años</dd>
+        <dt>Me, DE</dt><dd>mediana y desviación estándar para su edad en la referencia de la OMS</dd>
+        <dt>𝟏[·]</dt><dd>vale 1 si se cumple la condición y 0 si no</dd>
+      </dl>
+      <p class="small">Censo de talla del MINEDU: 100,446 niños en 185 distritos. La matrícula primaria supera el 95% a ambos lados. Media regional de talla baja: 40%.</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Ahora el mismo recorrido en fórmula. Consumo: tomo el gasto del hogar C, le resto las transferencias T, lo llevo a precios de Lima con δ, lo divido entre adultos equivalentes (un niño de 5 a 14 cuenta 0.5 y uno de 0 a 4, 0.4) y saco logaritmo. Por eso γ se lee como cambio porcentual.</p>
+    <p>Paso 2, talla: comparo la talla h del niño con la mediana de la OMS para su edad, en desviaciones estándar. Si está más de 2 por debajo, el indicador vale 1. Por eso en talla γ se lee en puntos porcentuales.</p>
+  </aside>
+</section>

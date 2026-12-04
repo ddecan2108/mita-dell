@@ -1,0 +1,26 @@
+<section class="slide page" id="rd" data-title="La lógica de la regresión discontinua" data-hl='["","r-c","r-c r-g"]'>
+  <h1>La idea: comparar justo a ambos lados del corte</h1>
+  <div class="cols" style="margin-top:26px;gap:56px">
+    <div class="stack">
+      <div class="fig" data-chart="rdSketch" style="height:360px"></div>
+      <p>Si todo lo demás cambia suavemente al cruzar la frontera, un salto brusco justo en la línea solo puede venir de la mita.</p>
+      <p class="small" data-a="fade" style="--d:1200ms">En la siguiente lámina: qué tipo de regresión discontinua usa Dell.</p>
+    </div>
+    <div class="stack" style="gap:22px">
+      <div data-step="1" class="stack"><p class="small">Supuesto de continuidad</p>
+        <div class="eq m" data-tex="\cssId{r-c}{E[c_1\mid x,y]\ \ \text{y}\ \ E[c_0\mid x,y]}\ \ \text{continuas en la frontera } B"></div></div>
+      <div data-step="2" class="stack"><p class="small">Lo que se estima: el salto en un punto b de la frontera</p>
+        <div class="eq m" data-tex="\cssId{r-g}{\gamma(b)}=\lim_{(x,y)\to b,\ (x,y)\in M} E[c\mid x,y]\;-\lim_{(x,y)\to b,\ (x,y)\notin M} E[c\mid x,y]"></div></div>
+      <dl class="terms" data-step="1">
+        <dt>c₁, c₀</dt><dd>bienestar con mita y sin mita; de cada lugar solo vemos uno</dd>
+        <dt>x, y</dt><dd>longitud y latitud: las variables de asignación</dd>
+        <dt>M, B, b</dt><dd>zona mita, su frontera y un punto de ella</dd>
+        <dt data-step="2">γ(b)</dt><dd data-step="2">el salto en b; Dell estima el promedio a lo largo del tramo</dd>
+      </dl>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>El gráfico es un esquema, no datos. «Continuidad significa que, sin la mita, el bienestar no habría saltado justo en esa línea. Por eso quien vive justo afuera es el contrafactual de quien vive justo adentro.»</p>
+    <p>El texto de Dell anuncia dos supuestos y enuncia el primero; el segundo, implícito, es que el polinomio aproxime bien la parte suave. El supuesto de no reordenarse a un lado (no sorting) no lo enfatiza: trata la migración como posible canal.</p>
+  </aside>
+</section>

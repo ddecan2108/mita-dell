@@ -1,0 +1,64 @@
+<section class="slide page" id="tipo-rd" data-title="¿Qué tipo de regresión discontinua?">
+  <h1>¿Qué tipo de regresión discontinua usa Dell?</h1>
+  <div class="answer" data-a="rise" style="--d:250ms;margin-top:26px">
+    <svg class="ic"><use href="#i-target"/></svg>
+    <p>Una RD <span style="color:var(--gold-lt)">geográfica</span>: <span data-step="1" style="display:inline">nítida,</span> <span data-step="2" style="display:inline">multidimensional</span> <span data-step="3" style="display:inline">y semiparamétrica.</span></p>
+  </div>
+  <div class="cols c3" style="margin-top:22px;gap:26px">
+    <div class="mini" data-step="1">
+      <div class="row" style="justify-content:space-between"><h3>Nítida, no difusa</h3><span class="chip m"><svg class="ic"><use href="#i-check"/></svg>Dell</span></div>
+      <svg class="dia" viewBox="0 0 400 180" width="100%" height="170" role="img" aria-label="Probabilidad de mita: salta de 1 a 0 en la frontera">
+        <line x1="40" y1="150" x2="390" y2="150" stroke="var(--rule)"/><line x1="40" y1="20" x2="40" y2="150" stroke="var(--rule)"/>
+        <line x1="215" y1="16" x2="215" y2="154" stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 5"/>
+        <path data-a="draw" style="--d:500ms" pathLength="1" d="M42 62C120 62 180 70 213 74L217 118C250 124 320 126 388 128" fill="none" stroke="var(--gry)" stroke-width="3" stroke-dasharray="1 0"/>
+        <path data-a="draw" style="--d:200ms" pathLength="1" d="M42 34H215V148H388" fill="none" stroke="var(--mita-ch)" stroke-width="5" stroke-linejoin="round"/>
+        <text x="30" y="40" class="lab" text-anchor="end">1</text><text x="30" y="154" class="lab" text-anchor="end">0</text>
+        <text x="120" y="174" class="lab" text-anchor="middle">dentro</text><text x="300" y="174" class="lab" text-anchor="middle">fuera</text>
+        <text x="300" y="112" class="lab" text-anchor="middle">difusa</text><text x="128" y="26" class="lab" text-anchor="middle" style="fill:var(--mita-ch);font-weight:700">nítida</text>
+      </svg>
+      <p>La mita es una función determinística de la ubicación: todo distrito de adentro debía enviar mitayos y ninguno de afuera. <span class="cite">p. 1870</span></p>
+      <p class="small">En esta zona las comunidades cumplieron sobre todo con personas, no con plata. <span class="cite">p. 1867</span></p>
+    </div>
+    <div class="mini" data-step="2">
+      <div class="row" style="justify-content:space-between"><h3>Multidimensional</h3><span class="chip m"><svg class="ic"><use href="#i-check"/></svg>Dell</span></div>
+      <svg class="dia" viewBox="0 0 400 196" width="100%" height="185" role="img" aria-label="Arriba un corte en una recta; abajo un corte que es una línea en un mapa">
+        <line x1="20" y1="34" x2="390" y2="34" stroke="var(--gry)" stroke-width="3"/><circle cx="205" cy="34" r="8" fill="var(--card)" stroke="var(--ink)" stroke-width="3"/>
+        <text x="20" y="18" class="lab">RD clásica: un puntaje y un corte</text><text x="20" y="190" class="lab">RD de Dell: el corte es la frontera en longitud y latitud</text>
+        <rect x="20" y="60" width="370" height="108" rx="12" fill="var(--bg)"/>
+        <path data-a="draw" style="--d:300ms" pathLength="1" d="M150 60C200 88 160 120 236 168" fill="none" stroke="var(--mita-ch)" stroke-width="5"/>
+        <g data-a="fade" style="--d:900ms"><g fill="var(--mita-ch)"><circle cx="60" cy="90" r="6"/><circle cx="95" cy="130" r="6"/><circle cx="130" cy="100" r="6"/><circle cx="70" cy="148" r="6"/><circle cx="150" cy="140" r="6"/><circle cx="110" cy="76" r="6"/></g>
+        <g fill="var(--exento-ch)"><circle cx="250" cy="90" r="6"/><circle cx="300" cy="120" r="6"/><circle cx="340" cy="80" r="6"/><circle cx="280" cy="150" r="6"/><circle cx="360" cy="140" r="6"/><circle cx="215" cy="74" r="6"/></g></g>
+        
+      </svg>
+      <p>Dos variables de asignación: longitud y latitud. El umbral es una línea en el mapa, no un punto; por eso se llama RD geográfica. <span class="cite">p. 1870</span></p>
+    </div>
+    <div class="mini" data-step="3">
+      <div class="row" style="justify-content:space-between"><h3>Semiparamétrica</h3><span class="chip m"><svg class="ic"><use href="#i-check"/></svg>Dell</span></div>
+      <svg class="dia" viewBox="0 0 400 180" width="100%" height="170" role="img" aria-label="Puntos a ambos lados de la frontera con curvas polinómicas y una franja de 50 km">
+        <rect x="120" y="26" width="190" height="140" fill="var(--lamb)"/><text x="215" y="16" class="lab" text-anchor="middle" style="fill:var(--amb)">franja de 50 km</text>
+        <line x1="215" y1="26" x2="215" y2="166" stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 5"/>
+        <g fill="var(--mita-ch)" opacity=".8"><circle cx="40" cy="128" r="4.5"/><circle cx="62" cy="116" r="4.5"/><circle cx="84" cy="132" r="4.5"/><circle cx="106" cy="118" r="4.5"/><circle cx="128" cy="126" r="4.5"/><circle cx="150" cy="112" r="4.5"/><circle cx="172" cy="124" r="4.5"/><circle cx="194" cy="116" r="4.5"/></g>
+        <g fill="var(--exento-ch)" opacity=".8"><circle cx="232" cy="76" r="4.5"/><circle cx="254" cy="66" r="4.5"/><circle cx="276" cy="80" r="4.5"/><circle cx="298" cy="70" r="4.5"/><circle cx="320" cy="62" r="4.5"/><circle cx="342" cy="74" r="4.5"/><circle cx="364" cy="60" r="4.5"/><circle cx="386" cy="68" r="4.5"/></g>
+        <path data-a="draw" style="--d:300ms" pathLength="1" d="M36 126C90 118 150 124 213 116" fill="none" stroke="var(--mita-ch)" stroke-width="4"/>
+        <path data-a="draw" style="--d:600ms" pathLength="1" d="M217 74C270 70 330 68 390 62" fill="none" stroke="var(--exento-ch)" stroke-width="4"/>
+        <path data-a="fade" style="--d:1300ms" d="M226 112V82" stroke="var(--ink)" stroke-width="2.2" marker-end="url(#arG)"/>
+        <defs><marker id="arG" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
+        <text x="234" y="104" class="val" data-a="fade" style="--d:1300ms">γ</text>
+      </svg>
+      <p>Sin coordenadas exactas de cada hogar ni muestras grandes, una RD no paramétrica no era viable. Dell limita la muestra a 50 km y modela la ubicación con un polinomio. <span class="cite">p. 1875</span></p>
+    </div>
+  </div>
+  <div class="row" style="margin-top:20px;gap:12px;flex-wrap:wrap" data-step="4">
+    <span class="chip g" data-a="pop" style="--d:0ms"><span>Supuesto: E[c<sub>1</sub>|x,y] y E[c<sub>0</sub>|x,y] continuas en la frontera</span></span>
+    <span class="chip g" data-a="pop" style="--d:150ms">El polinomio aproxima bien la parte suave</span>
+    <span class="chip g" data-a="pop" style="--d:300ms">Efectos fijos por tramo y errores agrupados por distrito</span>
+    <span class="chip" data-a="pop" style="--d:450ms">Según Dell, la primera RD multidimensional semiparamétrica</span>
+  </div>
+  <aside class="notes">
+    <p>Respuesta directa a «¿qué tipo de RD es?»: una <b>RD geográfica</b> con tres rasgos.</p>
+    <p>Paso 2, <b>nítida (sharp)</b>: Dell escribe que el tratamiento es una función determinística y discontinua de la longitud y la latitud (p. 1870). Al cruzar la línea, la probabilidad de mita pasa de 1 a 0. En una RD difusa (fuzzy) el salto sería parcial y habría que usar variables instrumentales. Matiz: algunas comunidades de Bolivia pagaban en plata, pero en esta zona se cumplió sobre todo con personas (p. 1867).</p>
+    <p>Paso 3, <b>multidimensional</b>: en la RD clásica hay un solo puntaje (por ejemplo, una nota de examen) y un corte. Aquí la variable de asignación es la ubicación, con dos coordenadas, y el corte es la frontera. Los supuestos de identificación son los mismos que en una RD de una dimensión (p. 1870).</p>
+    <p>Paso 4, <b>semiparamétrica</b>: lo ideal sería una RD no paramétrica con observaciones muy cerca de la línea, pero las encuestas no traen coordenadas exactas y las muestras son chicas. Por eso restringe a 50 km y controla la ubicación con un polinomio (tres formas, que veremos), más efectos fijos de tramo (p. 1875). Dell dice que es la primera RD multidimensional semiparamétrica.</p>
+    <p>Paso 5: los supuestos y la inferencia.</p>
+  </aside>
+</section>

@@ -1,0 +1,65 @@
+<template id="pop-siglas"><h3>Siglas y términos</h3>
+<dl>
+<dt>RD</dt><dd>Regresión discontinua: compara lo que pasa justo a ambos lados de un umbral; aquí, la frontera de la mita.</dd>
+<dt>γ (gamma)</dt><dd>El efecto de la mita: el salto en el resultado al cruzar la frontera.</dd>
+<dt>φ<sub>b</sub></dt><dd>Efectos fijos de tramo: solo se comparan distritos vecinos del mismo tramo de frontera.</dd>
+<dt>f(ubicación)</dt><dd>Polinomio que controla la variación suave con el lugar: en longitud y latitud, en la distancia a Potosí o en la distancia a la frontera.</dd>
+<dt>Franja</dt><dd>Distancia máxima a la frontera que entra en la muestra: 100, 75, 50 o 25 km.</dd>
+<dt>ENAHO</dt><dd>Encuesta Nacional de Hogares del INEI. Dell usa la de 2001 para el consumo del hogar.</dd>
+<dt>Censo de talla</dt><dd>Censo del Ministerio de Educación (2005) que mide a los escolares de 6 a 9 años.</dd>
+<dt>Talla baja</dt><dd>Niño cuya estatura está más de 2 desviaciones estándar por debajo de la mediana para su edad (desnutrición crónica).</dd>
+<dt>p.p.</dt><dd>Puntos porcentuales: de 40% a 46% son 6 p.p.</dd>
+<dt>Placebo</dt><dd>Prueba con algo que la mita no pudo causar, como el tributo de 1572, anterior a ella.</dd>
+<dt>Conley</dt><dd>Errores estándar que permiten correlación entre lugares cercanos.</dd>
+<dt>SIG</dt><dd>Sistemas de información geográfica: con ellos Dell ubicó cada distrito frente a la línea.</dd>
+<dt>AJR</dt><dd>Acemoglu, Johnson y Robinson, premios Nobel de Economía 2024.</dd>
+<dt>Mitayo</dt><dd>Hombre enviado por turno a la mita.</dd>
+</dl></template>
+
+<template id="pop-fuentes"><h3>Cómo se sabe qué distritos fueron mita</h3><p class="ptag">Tratamiento: mita<sub>d</sub> = 1</p>
+<ul><li><b>Potosí:</b> lista de pueblos obligados de Saignes (1984).</li><li><b>Huancavelica:</b> lista de Amat y Junient (1947).</li>
+<li><b>Puente al presente:</b> la <em>Geografía del Perú Virreinal</em> de Cosme Bueno (1764–1778) ubica cada pueblo colonial en su provincia; muchos son hoy distritos con el mismo nombre.</li>
+<li><b>Resultado:</b> cada distrito actual queda marcado como mita o exento (Tabla A1 del suplemento).</li></ul>
+<p class="pnote">La asignación es por distrito; por eso los errores estándar se agrupan por distrito.</p>
+<button class="lnk2" data-goto="archivo">Ver «Del archivo al mapa»</button></template>
+
+<template id="pop-control"><h3>Por qué los exentos sirven de control</h3><p class="ptag">Control: mita<sub>d</sub> = 0</p>
+<p>La regresión discontinua necesita que, sin la mita, los dos lados hubieran evolucionado igual cerca de la línea (continuidad).</p>
+<div class="pgrid"><span>Altitud</span><b>sin diferencia</b><span>Población indígena</span><b>sin diferencia significativa</b><span>Tributo de 1572 (antes de la mita)</span><b>sin diferencia</b><span>Pendiente</span><b>algo menor del lado mita</b></div>
+<p class="tiny" style="font-size:15px">Tabla I, franja de 50 km. La pendiente difiere al 10%; Dell la controla y muestra que no explica los resultados.</p>
+<p>Además Dell usa solo el tramo que cruza la cordillera, donde la altitud no cambia, y excluye el Cusco metropolitano.</p>
+<button class="lnk2" data-goto="balance">Ver la prueba de balance</button></template>
+
+<template id="pop-nitida"><h3>Nítida frente a difusa</h3>
+<p><b>Nítida (sharp):</b> la probabilidad de tratamiento salta de 0 a 1 en el umbral. γ se estima directamente como el salto en el resultado.</p>
+<p><b>Difusa (fuzzy):</b> el salto en la probabilidad es menor que 1, por ejemplo si muchas comunidades hubieran pagado en plata en vez de enviar hombres. Habría que dividir el salto del resultado entre el salto de la probabilidad, como con variables instrumentales.</p>
+<p class="pnote">En la zona estudiada se cumplió sobre todo con personas (p. 1867): por eso Dell trata la mita como nítida.</p></template>
+
+<template id="pop-multi"><h3>Una variable de asignación con dos coordenadas</h3>
+<p>En una RD clásica hay un solo puntaje, por ejemplo una nota de examen, y un corte. Aquí lo que asigna el tratamiento es la <b>ubicación</b>: longitud y latitud.</p>
+<p>Por eso f(ubicación) se prueba de tres maneras:</p>
+<ul><li>Polinomio cúbico en longitud y latitud (9 términos).</li><li>Polinomio cúbico en la distancia a Potosí.</li><li>Polinomio cúbico en la distancia a la frontera.</li></ul>
+<button class="lnk2" data-goto="tres-f">Ver las tres formas</button></template>
+
+<template id="pop-semi"><h3>¿Por qué semiparamétrica?</h3>
+<p>Lo ideal sería comparar solo observaciones pegadas a la línea (RD no paramétrica). Pero la encuesta no trae la ubicación exacta de cada hogar y las muestras son chicas (52 distritos en consumo).</p>
+<p>Dell combina dos cosas: <b>restringe la muestra</b> a franjas cercanas (100, 75, 50, 25 km) y <b>controla la ubicación</b> con un polinomio, más efectos fijos de tramo (p. 1875).</p>
+<p class="pnote">Crítica posterior: Gelman e Imbens (2019) recomiendan regresiones locales lineales en vez de polinomios globales.</p>
+<button class="lnk2" data-goto="figura3">Ver la Figura 3</button></template>
+
+<template id="pop-calc"><h3>De γ a porcentajes</h3>
+<p><b>Consumo:</b> la variable está en logaritmos, así que el efecto en porcentaje es e<sup>γ</sup> − 1.</p>
+<div class="peq">γ = −0.331 (polinomio en longitud y latitud) → e<sup>−0.331</sup> − 1 = −28.2%</div>
+<p style="margin-top:10px"><b>Talla baja:</b> la variable vale 1 si el niño tiene talla baja; γ ya está en puntos porcentuales.</p>
+<div class="peq">γ = 0.064 (polinomio en distancia a la frontera) → +6.4 p.p., unos 16% más que la media regional de 40%</div>
+<p class="pnote" style="margin-top:10px">Muestra de 50 km, Tabla II. Según el polinomio, el consumo cae entre 20% y 28%.</p>
+<button class="lnk2" data-goto="tabla2">Ver la Tabla II</button></template>
+
+<template id="pop-potosi"><h3>Potosí y Huancavelica</h3>
+<div class="pgrid"><span>Potosí (hoy Bolivia)</span><b>plata, descubierta en 1545</b><span>Huancavelica (Perú)</span><b>mercurio, mina del Estado</b><span>Mitayos asignados a Potosí</span><b>14,181</b><span>Mitayos asignados a Huancavelica</span><b>3,280</b></div>
+<p>El mercurio servía para refinar la plata: por eso las dos minas recibían mitayos (Dell, 2010, pp. 1866–1867).</p></template>
+
+<template id="pop-conley"><h3>La crítica del ruido espacial</h3>
+<p>Conley y Kelly (2024) reemplazan la variable de tratamiento por ruido con la misma estructura espacial. Si el ruido también «da significativo», los errores estándar están subestimados.</p>
+<div class="pgrid"><span>p-valor original de Dell</span><b>0.001</b><span>p-valor con su corrección</span><b>≈ 0.19</b></div>
+<p class="pnote">Es un documento de trabajo sobre toda la literatura de persistencia, no solo sobre Dell.</p></template>

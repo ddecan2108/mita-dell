@@ -1,0 +1,23 @@
+<section class="slide plate" id="figura3" data-title="Por qué cambia la estimación (Figura 3)"
+  data-map='[{"terrain":"study","exag":0,"st":{"outlines":1},"lines":{"stStudy":1},"surface":"mkt","k":0,"dots":false,"wash":0.55,"cam":"dataSide","offset":640},{},{}]'>
+  <div class="legend wide" style="gap:14px">
+    <h1>Por qué cambia el salto: la Figura 3</h1>
+    <div class="eq" data-tex="\mathrm{venta}_i=\alpha+\gamma\,\mathrm{mita}_d+\sum_{1\le p+q\le k}a_{pq}\,x^{p}y^{q}+\varepsilon_i"></div>
+    <label for="deg" class="small">Grado del polinomio en longitud y latitud, k</label>
+    <input id="deg" class="deg" type="range" min="0" max="3" step="0.01" value="0">
+    <div class="ticks"><span>0</span><span>1</span><span>2</span><span>3</span></div>
+    <div class="readout"><span class="big m mita num" id="degOut">−24.4 p.p.</span><span class="small" id="degName">sin polinomio</span></div>
+    <p class="small" data-at="0">La zona mita se ve como un «cañón» de baja venta. Sin polinomio, todo el cañón cuenta como salto.</p>
+    <p class="small" data-at="1">Al subir k, la superficie se empina junto a la frontera y <b>se queda con parte del salto</b>: con el cúbico, la mayor parte de la caída se explica como tendencia suave.</p>
+    <div data-at="2" class="stack" style="gap:10px">
+      <p class="small">Un polinomio con tantos términos como datos ajustaría todo con salto cero; uno muy rígido puede confundir tendencias con salto. Por eso Dell reporta el rango, de −7.4 a −22.5.</p>
+      <div class="answer"><svg class="ic"><use href="#i-route"/></svg><div><p style="font-size:22px">Los resultados son consistentes con un canal de caminos y mercados.</p><p class="tiny">El artículo deja abierta la magnitud de su contribución al efecto sobre el consumo.</p></div></div>
+    </div>
+  </div>
+  <p class="source">Superficies de la Figura 3 de Dell, con sus parámetros</p>
+  <aside class="notes">
+    <p>«Los dos ejes del plano son longitud y latitud; la altura es la proporción predicha de hogares que venden. La zona mita se ve como un cañón.» Empiezo con k = 0: −24.4 puntos.</p>
+    <p>Paso 2: el deslizador salta a k = 3. Lineal −17.9, cuadrático −9.5, cúbico −8.3. Un polinomio más flexible se empina junto a la frontera y absorbe parte del salto. Por eso el panel A de la Tabla IX da −7.4.</p>
+    <p>Paso 3, la conclusión prudente: los resultados son consistentes con un canal de caminos y mercados; el artículo deja abierta cuánto de la caída del consumo pasa por ese canal. Las cifras del deslizador salen de los parámetros de la figura, que no incluyen todos los controles; las de la tabla son las oficiales.</p>
+  </aside>
+</section>

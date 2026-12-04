@@ -1,0 +1,32 @@
+<section class="slide page" id="geometria" data-title="Dónde está el umbral y quién entra">
+  <h1>Dónde está el umbral y quién entra</h1>
+  <div class="geo2" style="margin-top:18px">
+    <div class="fig llplane" data-chart="lonlat"></div>
+    <div class="stack" style="gap:14px">
+      <ol class="stepper v" aria-label="Lectura del plano">
+        <li><b>1</b>Cada punto, una capital</li><li><b>2</b>La curva decide el lado</li><li><b>3</b>La distancia decide si entra</li><li><b>4</b>Franjas de la muestra</li>
+      </ol>
+      <div data-at="0"><p>Dell ubica cada capital distrital con dos números: <b>longitud</b>, en el eje horizontal, y <b>latitud</b>, en el vertical. Por eso la RD tiene dos variables de asignación.</p></div>
+      <div data-at="1"><p>La <b class="mita">curva histórica</b> determina el lado: las capitales de un lado son mita (tratamiento) y las del otro, exentas (control).</p><p class="small">Se resalta el tramo que cruza los Andes; el resto del perímetro, punteado, sigue el borde de la cordillera y no se usa.</p></div>
+      <div data-at="2"><p>La <b>distancia de cada capital al punto más cercano de la curva</b> determina si entra en la muestra:</p><div class="eq" data-tex="r_d=\min_{b\in B}\lVert (x_d,y_d)-b\rVert"></div><p class="small">Distancia sin signo, en km. El lado lo da mita<sub>d</sub>.</p></div>
+      <div data-at="3">
+        <div class="seg" role="group" aria-label="Franja"><button data-ll="100" aria-pressed="false">100 km</button><button data-ll="75" aria-pressed="false">75 km</button><button data-ll="50" aria-pressed="true">50 km</button></div>
+        <table class="t" style="margin-top:12px">
+          <thead><tr><th>Franja</th><th>Distritos</th><th class="mita">Mita</th><th class="exento">Exentos</th></tr></thead>
+          <tbody>
+            <tr data-llrow="100"><td>&lt; 100 km</td><td>289</td><td>203</td><td>86</td></tr>
+            <tr data-llrow="75"><td>&lt; 75 km</td><td>239</td><td>162</td><td>77</td></tr>
+            <tr data-llrow="50" class="focus"><td>&lt; 50 km, base</td><td>185</td><td>123</td><td>62</td></tr>
+          </tbody>
+        </table>
+        <p class="tiny" style="margin-top:10px">Círculos huecos: Cusco metropolitano, excluido. Los conteos coinciden con los grupos de la Tabla II (289, 239 y 185 distritos en talla).</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Paso 1: «Esto es un plano: longitud en el eje horizontal y latitud en el vertical. Cada punto es la capital de un distrito.» Todavía en gris.</p>
+    <p>Paso 2: aparece la curva de la mita y los puntos toman color. La curva histórica decide el lado. El tramo grueso cruza los Andes; el punteado sigue el precipicio y Dell no lo usa.</p>
+    <p>Paso 3: Acomayo está a 8.3 km del punto más cercano de la curva; Calca, a 24.7 km. Esa distancia decide si un distrito entra en la franja.</p>
+    <p>Paso 4: con los botones muestro cómo la muestra se encoge de 100 a 50 km. Los grises quedan fuera.</p>
+  </aside>
+</section>

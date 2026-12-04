@@ -1,0 +1,35 @@
+<section class="slide plate" id="balance" data-title="¿Qué tan comparables eran los dos lados?"
+  data-map='[{"terrain":"study","st":{"outlines":1,"districts":1},"lines":{"stStudy":1},"exag":6,"cam":"low","offset":640,"rotate":true}]'>
+  <div class="legend wide" style="gap:12px">
+    <h1>¿Qué tan comparables eran los dos lados?</h1>
+    <p class="small"><i class="key m"></i>dentro de la mita <i class="key e" style="margin-left:14px"></i>fuera · franja de 50 km (Tabla I)</p>
+    <div class="fig" data-chart="balance" style="height:286px"></div>
+    <div data-at="0" class="stack" style="gap:8px">
+      <p>La altitud decide el clima y los cultivos en los Andes: 4,117 m dentro y 4,096 m fuera. Hogares indígenas: 71% y 65%. <b>Ninguna diferencia es significativa.</b></p>
+    </div>
+    <div data-at="1" class="stack" style="gap:8px">
+      <p><b>La pendiente es sensible al método de inferencia.</b> Diferencia: 5.87° − 6.95° = −1.08°.</p>
+      <svg class="cimini" viewBox="0 0 640 150" role="img" aria-label="Intervalos de la diferencia de pendiente con dos errores estándar">
+        <line x1="348" x2="348" y1="10" y2="118" class="ax"/>
+        <g class="lab"><text x="84" y="140" text-anchor="middle">−3°</text><text x="172" y="140" text-anchor="middle">−2°</text><text x="260" y="140" text-anchor="middle">−1°</text><text x="348" y="140" text-anchor="middle">0</text><text x="436" y="140" text-anchor="middle">+1°</text></g>
+        <text x="10" y="30" class="lab2">Error robusto, 0.58</text>
+        <line x1="153" x2="353" y1="46" y2="46" class="cil m"/><circle cx="253" cy="46" r="7" class="cip m"/>
+        <text x="362" y="52" class="lab">t = −1.86: significativa al 10%</text>
+        <text x="10" y="82" class="lab2">Error de Conley, 0.95</text>
+        <line x1="89" x2="417" y1="98" y2="98" class="cil g"/><circle cx="253" cy="98" r="7" class="cip g"/>
+        <text x="425" y="104" class="lab">t = −1.14: no</text>
+      </svg>
+      <p class="small">Conley permite que distritos cercanos se parezcan entre sí; su error es mayor y la diferencia deja de ser significativa.</p>
+    </div>
+    <div data-at="2" class="stack" style="gap:8px">
+      <p><b>Condiciones de partida que se pueden observar:</b> el tributo de 1572, cómo se repartía y la demografía de ese año. Si los lados ya eran distintos antes de la mita, ahí se vería.</p>
+      <p class="small">Tributo medio en 1572: 1.58 y 1.61 en logaritmos, sin diferencia. La siguiente lámina aplica la ecuación completa a esos datos (Tabla V).</p>
+    </div>
+  </div>
+  <p class="source">Relieve exagerado 6 veces. Altitud y pendiente en celdas de 20 × 20 km</p>
+  <aside class="notes">
+    <p>Cambio de pregunta: no «son iguales», sino «¿qué tan comparables eran?». El relieve está exagerado para que se vea que la cordillera no cambia al cruzar la línea. Altitud 4,117 frente a 4,096 m; hogares indígenas 71% y 65%; sin diferencias significativas.</p>
+    <p>Paso 2, la pendiente: con errores robustos, la diferencia de −1.08 grados es significativa al 10% (t = −1.86); con errores de Conley, que permiten correlación entre lugares cercanos, no lo es (t = −1.14). Es decir, la conclusión depende del método de inferencia. Dell la incluye como control en todas las regresiones.</p>
+    <p>Paso 3: el tributo de 1572, su reparto y la demografía son pruebas de las condiciones de partida que se pueden observar. Lo que no se observa no se puede probar así; esa es la limitación honesta de toda RD.</p>
+  </aside>
+</section>

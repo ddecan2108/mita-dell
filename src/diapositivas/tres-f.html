@@ -1,0 +1,36 @@
+<section class="slide page" id="tres-f" data-title="Tres formas de modelar la geografía">
+  <h1>Los tres ajustes de Dell para f(·)</h1>
+  <div class="cols c3 fcols" style="margin-top:22px;gap:34px">
+    <div class="stack fcol" style="gap:10px">
+      <div class="fig fmap" data-chart="fmaps" data-kind="A"></div>
+      <h2><span class="pn">A</span>Longitud y latitud</h2>
+      <div class="eq" data-tex="f_A=\textstyle\sum_{1\le p+q\le 3} a_{pq}\,x^{p}y^{q}"></div>
+      <p class="small">Polinomio cúbico en las coordenadas: <b>9 términos</b>, de x, y hasta xy² e y³. Conserva toda la posición en el mapa y es lo más parecido a una RD estándar en dos dimensiones.</p>
+      <p class="small"><b>Riesgo:</b> con 52 distritos en consumo, 9 términos gastan información y pueden absorber parte del salto.</p>
+      <p class="res">Consumo, 50 km: <b>−0.331</b> <span>(0.219)</span></p>
+    </div>
+    <div class="stack fcol" data-step="1" style="gap:10px">
+      <div class="fig fmap" data-chart="fmaps" data-kind="B"></div>
+      <h2><span class="pn">B</span>Distancia a Potosí</h2>
+      <div class="eq" data-tex="f_B=b_1p_d+b_2p_d^{2}+b_3p_d^{3}"></div>
+      <p class="small">Cúbico en la distancia de la capital a Potosí, que llegó a superar los 200,000 habitantes y dominaba el comercio: capta un gradiente económico real. <b>3 términos.</b></p>
+      <p class="small"><b>Riesgo:</b> no es la distancia a la frontera, así que se aparta del esquema RD clásico.</p>
+      <p class="res">Consumo, 50 km: <b>−0.329</b> <span>(0.096)</span></p>
+    </div>
+    <div class="stack fcol" data-step="2" style="gap:10px">
+      <div class="fig fmap" data-chart="fmaps" data-kind="C"></div>
+      <h2><span class="pn">C</span>Distancia a la frontera</h2>
+      <div class="eq" data-tex="f_C=k_1r_d+k_2r_d^{2}+k_3r_d^{3}"></div>
+      <p class="small">Cúbico en la distancia al punto más cercano de la línea: la RD unidimensional clásica. La distancia no tiene signo; el lado lo da mita<sub>d</sub>. <b>3 términos.</b></p>
+      <p class="small"><b>Riesgo:</b> ninguna fuente dice que esta distancia importe por sí misma para la economía.</p>
+      <p class="res">Consumo, 50 km: <b>−0.224</b> <span>(0.092)</span></p>
+    </div>
+  </div>
+  <p class="lead" data-step="3" style="margin-top:16px;font-size:23px"><b>Si tres maneras muy distintas de describir el lugar dan un salto parecido, el resultado no depende de una forma particular.</b> En la base, el polinomio es el mismo a ambos lados; la Tabla III prueba otras 14 variantes.</p>
+  <aside class="notes">
+    <p>Abro los tres ajustes uno por uno, cada uno dibujado sobre la zona de estudio con los datos de Dell.</p>
+    <p>A: la cuadrícula de longitud y latitud. Es el más parecido a una RD estándar en dos dimensiones, pero gasta 9 términos. Da −0.331 en consumo, con error 0.219.</p>
+    <p>Paso 2, B: los círculos alrededor de Potosí, el gran mercado colonial; los puntos más oscuros están más cerca. Da −0.329, con error 0.096.</p>
+    <p>Paso 3, C: las curvas a 25, 50, 75 y 100 km de la línea. Da −0.224, con error 0.092. Paso 4: la Tabla III prueba 14 variantes más.</p>
+  </aside>
+</section>

@@ -1,0 +1,21 @@
+<section class="slide page" id="variables" data-title="Cómo organizó Dell sus variables">
+  <h1>Cómo organizó Dell sus variables</h1>
+  <table class="t vars" style="margin-top:26px">
+    <thead><tr><th>Papel en la ecuación</th><th>Variable</th><th>Cómo se construye</th><th>Nivel</th><th>Fuente</th></tr></thead>
+    <tbody>
+      <tr class="rv" style="--i:0"><td><span class="role y">Resultado c<sub>idb</sub></span></td><td><b>Log del consumo equivalente</b></td><td>Gasto menos transferencias, a precios de Lima, por adulto equivalente</td><td>hogar</td><td>ENAHO 2001</td></tr>
+      <tr class="rv" style="--i:1"><td><span class="role y">Resultado c<sub>idb</sub></span></td><td><b>Retraso en talla</b></td><td>1 si la talla está más de 2 DE por debajo de la mediana OMS para su edad</td><td>escolar de 6 a 9 años</td><td>Censo de Talla 2005</td></tr>
+      <tr data-step="1" class="rv"><td><span class="role d">Tratamiento</span></td><td><b>mita<sub>d</sub></b></td><td>1 si el distrito colonial al que pertenece aportó mitayos; 0 si fue exento</td><td>distrito</td><td>Saignes; Amat y Junient; Tabla A1</td></tr>
+      <tr data-step="1" class="rv"><td><span class="role f">Ubicación, f(·)</span></td><td><b>Longitud y latitud</b> de la capital; <b>distancia a Potosí</b>; <b>distancia a la frontera</b></td><td>Coordenadas del INEI; distancias en línea recta, en km, en una proyección que casi no deforma el sur del Perú</td><td>distrito</td><td>INEI 2001; SIG de Dell</td></tr>
+      <tr data-step="2" class="rv"><td><span class="role x">Controles X<sub>id</sub></span></td><td><b>Altitud media y pendiente</b>; en consumo, <b>infantes, niños y adultos</b> del hogar</td><td>Altitud y pendiente promediadas sobre el área del distrito, en celdas de 1 km²</td><td>distrito; hogar</td><td>SRTM, NASA 2000; ENAHO</td></tr>
+      <tr data-step="2" class="rv"><td><span class="role p">Tramo φ<sub>b</sub></span></td><td><b>Tramo de frontera más cercano</b></td><td>La frontera se parte en 4 tramos de igual longitud; un efecto fijo por tramo</td><td>distrito</td><td>SIG de Dell</td></tr>
+      <tr data-step="3" class="rv"><td><span class="role s">Muestra y errores</span></td><td><b>Franja de 50 km</b> (también 100 y 75 km, y distritos limítrofes)</td><td>Sin Cusco metropolitano: 7 distritos exentos y 2 mita. Errores agrupados por distrito</td><td>—</td><td>Tablas II a IV</td></tr>
+    </tbody>
+  </table>
+  <p class="small" data-step="3" style="margin-top:18px">Para los canales, Dell aplica la misma ecuación a otras variables: haciendas (1689, 1845, 1940), alfabetismo y escolaridad (1876, 1940, 2001), caminos (2006) y venta de la cosecha (1994).</p>
+  <aside class="notes">
+    <p>Esta tabla ordena todo lo que entra en la ecuación. Primero los dos resultados, cada uno con su unidad: el hogar y el escolar.</p>
+    <p>Paso 2: el tratamiento, que es una variable 0 o 1 a nivel de distrito, y las variables de ubicación, que alimentan el polinomio f. Las tres formas de f usan longitud y latitud, la distancia a Potosí o la distancia a la frontera.</p>
+    <p>Paso 3: los controles, solo geografía física y composición del hogar, y los efectos fijos de tramo. Paso 4: la muestra y los errores agrupados por distrito.</p>
+  </aside>
+</section>

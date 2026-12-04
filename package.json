@@ -1,0 +1,24 @@
+{
+  "name": "exposicion-mita-dell-2010",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Presentación HTML5 de Dell (2010), The Persistent Effects of Peru's Mining Mita. Diseño y Evaluación de Políticas Públicas, grupo B.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "probar": "node herramientas/probar.mjs",
+    "miniaturas": "node herramientas/miniaturas.mjs",
+    "tablas": "python3 herramientas/gen_tablas.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource-variable/eb-garamond": "^5.3.0",
+    "@fontsource/cinzel": "^5.3.0",
+    "esbuild": "^0.28.2",
+    "mathjax-full": "^3.2.2",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}
